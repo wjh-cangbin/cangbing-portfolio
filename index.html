@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="藏饼 App 作品集。浏览 Windows 和 Android 的实际安装版界面，了解任务计划、随手记、动漫收藏、重要日子、健身和音乐。">
+  <meta name="theme-color" content="#fbf7f0">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./official-gallery.js" defer></script>
+  <title>藏饼 · 个人生活管理 App 作品集</title>
+</head>
+<body>
+  <header class="page-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>藏饼 <span class="brand-latin">CANGBING</span></a>
+      <nav aria-label="页面导航"><a href="#features">主要功能</a><a href="#recording">操作录屏</a><a href="#project">项目介绍</a></nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow">个人项目 <span aria-hidden="true">·</span> WINDOWS / ANDROID</p>
+        <h1 id="title">藏饼</h1>
+        <p class="tagline">安排计划与生活记录APP</p>
+        <p class="intro">用户可清晰的安排日计划和周计划并进行快速查看，同时可以记录生活的兴趣与细节。</p>
+        <a class="primary" href="#features">浏览 App 功能</a>
+      </div>
+      <figure class="product-view" aria-label="藏饼实际运行画面。Windows 显示计划，Android 显示首页。">
+        <div class="screen desktop-preview"><img src="./official-win-plan.webp" width="1266" height="713" alt="Windows 安装版计划页，左侧是应用导航，右侧是日期和任务。"></div>
+        <div class="screen phone-preview"><img src="./official-xiaomi-home.webp" alt="Android 正式版首页，显示今日进度、待办和随手记。"></div>
+        <figcaption>Windows 计划 <span aria-hidden="true">/</span> Android 首页</figcaption>
+      </figure>
+    </section>
+
+    <section id="features" class="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <div><h2 id="features-title">各板块一览</h2><p>浏览藏饼 1.0.4 正式版的各个功能，点开截图可以看清界面细节。</p></div>
+        </div>
+        <div class="showcase">
+          <div id="modules" class="modules" role="group" aria-label="主要功能"></div>
+          <div class="feature-content">
+            <div class="feature-copy">
+              <h3 id="feature-title">首页与计划</h3>
+              <p id="feature-overview">查看今天要做什么，切换日视图与周视图，或为一件事安排计划时段。</p>
+              <div id="steps" class="steps" role="group" aria-label="查看操作步骤"></div>
+            </div>
+            <figure class="feature-figure">
+              <button type="button" id="zoom" class="shot-button" aria-label="放大当前 App 截图">
+                <img id="preview" src="./official-xiaomi-home.webp" alt="Android 安装版首页">
+              </button>
+              <figcaption id="shot-caption">小米 14 真机 · 首页</figcaption>
+            </figure>
+          </div>
+          <noscript><p class="provenance">启用 JavaScript 后可切换功能和放大截图。</p></noscript>
+        </div>
+      </div>
+    </section>
+    <section id="recording" class="recording wrap" aria-labelledby="recording-title">
+      <div>
+        <p class="eyebrow">手机正式版录屏</p>
+        <h2 id="recording-title">打开APP，做日常计划操作</h2>
+        <p>从首页新建任务，设置计划日期和截止时间，再到计划页查看和勾选。</p>
+      </div>
+      <div class="video-stage">
+        <video controls playsinline preload="metadata" width="432" height="960" poster="./official-xiaomi-home.webp" aria-label="藏饼 Android 正式版操作录屏">
+          <source src="./daily-plan.mp4" type="video/mp4">
+          <a href="./daily-plan.mp4">打开操作录屏</a>
+        </video>
+      </div>
+    </section>
+    <section id="project" class="project wrap" aria-labelledby="project-title">
+      <div><p class="eyebrow">项目介绍</p><h2 id="project-title">从个人需求到<br>可安装的 App</h2></div>
+      <div>
+        <p>设计此项目的初衷是想把每天的计划安排与生活记录放在一个集成式APP中，以对用户计划进行提醒督促以及便于记录生活。Windows 提供宽屏计划和集中输入，Android 适合随手查看与记录。两端都支持本机保存，局域网同步用于在设备间延续记录。</p>
+        <p>项目经历了需求整理与撰写PRD文档、页面与交互设计、vibe coding开发、双端功能测试和安装验证等APP设计全流程。正式版 1.0.4 已在 Windows 与安卓系统上完成发表。</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap header-row"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>藏饼</a><a href="#top">回到顶部</a></div></footer>
+
+  <dialog id="lightbox" aria-labelledby="zoom-title">
+    <div class="zoom-header"><h2 id="zoom-title">App 截图</h2><button type="button" id="close-zoom">关闭</button></div>
+    <img id="zoom-image" alt="">
+  </dialog>
+</body>
+</html>
